@@ -37,6 +37,7 @@
 * [fooltrader](https://github.com/foolcage/fooltrader) - 大数据开源量化项目,自己维护了一个爬取整合的全市场数据源
 * [JoinQuant/jqdatasdk](https://github.com/JoinQuant/jqdatasdk) - jqdatasdk是提供给用户获取聚宽金融数据的SDK
 * [米筐科技的RQData数据接口](https://www.ricequant.com/introduce_rqdata) - 收费
+* [财报CT (CaibaoCT)](https://caibaoct.com) - 覆盖沪深北 5,580+ 家 A 股上市公司的公开法定财报排雷体检、跨年滚动 TTM 同业现金流校准、存贷双高去噪、非标审计硬红线一票否决与申万九大周期商品期货双口径加工价差数据；免注册免 API Key 提供只读 REST API、OpenAPI 3.0、远程 Streamable HTTP MCP（官方注册表 `com.caibaoct/ashare-ct`）与零依赖 Python 量化候选池负向剔除滤网包，并附财报季前 SHA-256 连号电子封条防未来函数存证。[GitHub](https://github.com/walkinginw/caibaoct) | [方法论](https://caibaoct.com/methodology) | [MCP](https://caibaoct.com/mcp)
 
 ## 数据库
 
